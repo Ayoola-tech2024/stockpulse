@@ -1,4 +1,7 @@
 # StockPulse ⚡
+
+[![Views](https://hits.sh/github.com/Ayoola-tech2024/stockpulse.svg?style=flat-square&label=Views&color=0e75b6)](https://hits.sh/github.com/Ayoola-tech2024/stockpulse/)
+
 > Production-ready Shopify Back-in-Stock & Pre-Order Waitlist app with native Shopify USD subscription billing and Online Store 2.0 Theme App Extensions.
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
